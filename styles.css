@@ -1,5 +1,12 @@
 /* Hotkey Preset Assistant styles for this plugin's settings tab. */
 
+/* Obsidian 1.13+'s declarative settings API renders into a standard
+   .setting-item row, which is a flex row by default. Our own content is
+   plain block-stacked, so force it back to block layout. */
+.setting-item.hka-settings-root {
+  display: block;
+}
+
 /* ── Tables ─────────────────────────────────────────────── */
 .hka-table {
   width: 100%;

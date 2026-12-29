@@ -1,4 +1,4 @@
-import { App, Hotkey, PluginSettingTab } from 'obsidian';
+import { App, Hotkey, PluginSettingTab, Setting, SettingDefinitionItem } from 'obsidian';
 import type HomekeyActionPlugin from './main';
 import { BLOCKS, COMMANDS } from './commandDefs';
 import { BlockMeta, CommandDef, DisplacedCommand, HotkeyManager, HotkeySettingTab, ObsidianInternals } from './types';
@@ -25,6 +25,27 @@ export class HomekeySettingTab extends PluginSettingTab {
 	constructor(app: App, plugin: HomekeyActionPlugin) {
 		super(app, plugin);
 		this.plugin = plugin;
+	}
+
+	// Obsidian 1.13+'s declarative settings API: if this returns a non-empty
+	// array, Obsidian's core renders from it (and indexes it for settings
+	// search) and never calls display(). display() below stays as the
+	// fallback for pre-1.13 hosts, which don't call this method at all.
+	getSettingDefinitions(): SettingDefinitionItem[] {
+		return [
+			{
+				name: 'Hotkey Preset Assistant',
+				render: (setting: Setting) => {
+					// setting.settingEl is a standard Setting row (.setting-item),
+					// which lays its children out as a flex row by default. Our
+					// own content (command blocks, displaced block) assumes normal
+					// block stacking, so force it back to block layout (see
+					// styles.css's .hka-settings-root).
+					setting.settingEl.addClass('hka-settings-root');
+					renderHotkeyPresetAssistant(setting.settingEl, this.plugin);
+				},
+			},
+		];
 	}
 
 	display(): void {
