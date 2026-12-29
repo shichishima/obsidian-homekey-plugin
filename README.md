@@ -81,10 +81,10 @@ giving up on the OS standard select-all shortcut,
 bind the hotkey to this command instead of `beginning-of-line` to Ctrl+A.
 
 # Installation
-```
-$ npm install
-$ npm run dev
-```
+Available in Obsidian's Community plugins — open Settings → Community plugins → Browse and search for "HOME key", or go directly via [this link](https://community.obsidian.md/plugins/homekey-action).
+
+# Settings
+The settings screen uses the [Hotkey Preset Assistant](https://shichishima.github.io/obsidian-universal-cursor-hotkeys/for-developers/hotkey-preset-assistant) pattern for applying recommended hotkeys.
 
 # Tips: Overriding the HOME key
 You can bind the Advanced command directly to the physical HOME key.
@@ -122,7 +122,7 @@ It does not yet support "visual line" movement (wrapped lines) found in some nat
  
 Both behaviors are configurable via the plugin settings.
 
-It also adds full Emacs-style navigation (Ctrl+P/N/B/F/E), Kill & Yank, and more.
+It also adds full Emacs-style navigation (Ctrl+P/N/B/F/E, title field included), Set-mark, Kill & Yank, and more.
 
 <table>
   <tr>
@@ -132,4 +132,4 @@ It also adds full Emacs-style navigation (Ctrl+P/N/B/F/E), Kill & Yank, and more
   </tr>
 </table>
 
-*(Install via [BRAT](https://github.com/TfTHacker/obsidian42-brat) — official listing under review)*
+*(Available in Obsidian's Community plugins — search for "Universal Cursor Hotkeys", or go directly via [this link](https://community.obsidian.md/plugins/universal-cursor-hotkeys).)*
