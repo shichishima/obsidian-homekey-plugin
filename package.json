@@ -1,6 +1,6 @@
 {
 	"name": "homekey-like-action",
-	"version": "0.1.0",
+	"version": "0.3.0",
 	"description": "Command to move cursor to beginning of line considering Markdown heading characters",
 	"main": "main.js",
 	"scripts": {
