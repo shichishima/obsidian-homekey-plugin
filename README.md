@@ -81,10 +81,7 @@ giving up on the OS standard select-all shortcut,
 bind the hotkey to this command instead of `beginning-of-line` to Ctrl+A.
 
 # Installation
-```
-$ npm install
-$ npm run dev
-```
+Available in Obsidian's Community plugins — open Settings → Community plugins → Browse and search for "HOME key", or go directly via [this link](https://community.obsidian.md/plugins/homekey-action).
 
 # Settings
 The settings screen uses the [Hotkey Preset Assistant](https://shichishima.github.io/obsidian-universal-cursor-hotkeys/for-developers/hotkey-preset-assistant) pattern for applying recommended hotkeys.
