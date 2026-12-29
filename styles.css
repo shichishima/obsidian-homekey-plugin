@@ -1,0 +1,65 @@
+/* Hotkey Preset Assistant styles for this plugin's settings tab. */
+
+/* ── Tables ─────────────────────────────────────────────── */
+.hka-table {
+  width: 100%;
+  margin: 0 0 1.5em;
+  border-collapse: collapse;
+}
+.hka-disp-table {
+  width: 100%;
+  margin: 0 0 1.5em;
+  border-collapse: collapse;
+}
+
+/* ── Row separators ──────────────────────────────────────── */
+.hka-row-thin { border-bottom: 1px solid var(--background-modifier-border); }
+
+/* ── KBD chip ────────────────────────────────────────────── */
+.hka-kbd {
+  display: inline-block;
+  background: var(--background-modifier-border);
+  border-radius: var(--radius-s, 4px);
+  padding: 1px 6px;
+  font-size: 0.85em;
+  font-family: var(--font-interface);
+}
+.hka-kbd-link { cursor: pointer; }
+.hka-kbd-link:hover { filter: brightness(0.8); }
+
+/* ── Title row ───────────────────────────────────────────── */
+.hka-title-flex { display: flex; align-items: center; gap: 10px; padding: 6px 0; }
+.hka-title-text { font-weight: 600; }
+.hka-block-toggle { display: inline-block; cursor: pointer; user-select: none; }
+
+/* ── Buttons ─────────────────────────────────────────────── */
+.hka-apply-btn  { font-size: 0.85em; padding: 2px 10px; }
+.hka-set-btn    { font-size: 0.75em; padding: 0 6px; line-height: 1.2; min-width: 5em; }
+.hka-open-btn   { font-size: 0.75em; padding: 0 6px; line-height: 1.2; min-width: 5em; }
+.hka-open-btn:hover { filter: brightness(0.8); }
+.hka-disp-table .hka-restore-btn { font-size: 0.75em; padding: 2px 8px; }
+
+/* ── Column headers ──────────────────────────────────────── */
+.hka-col-header        { padding: 2px 8px; font-size: 0.8em; opacity: 0.5; }
+.hka-col-header-first  { padding-left: 8px; }
+.hka-col-header-action { text-align: right; cursor: pointer; user-select: none; white-space: nowrap; }
+
+/* ── Data cells ──────────────────────────────────────────── */
+.hka-cell-name   { padding: 2px 8px; white-space: nowrap; }
+.hka-cell-key    { padding: 2px 8px; white-space: nowrap; }
+.hka-key-stack   { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 4px; }
+.hka-cell-status { padding: 2px 8px; font-size: 0.9em; white-space: normal; }
+.hka-cell-action { padding: 2px 8px; white-space: nowrap; text-align: right; }
+
+/* ── Links ───────────────────────────────────────────────── */
+.hka-inline-link { cursor: pointer; }
+.hka-cmd-link    { cursor: pointer; color: inherit; text-decoration: none; }
+.hka-cmd-link:hover { text-decoration: underline; }
+.hka-more-link   { display: block; font-size: 0.75em; opacity: 0.6; cursor: pointer; }
+
+/* ── Visibility helpers ──────────────────────────────────── */
+.hka-vis-hidden { visibility: hidden; }
+
+/* ── Misc ────────────────────────────────────────────────── */
+.hka-empty-dash   { opacity: 0.5; }
+.hka-no-displaced { padding: 4px 8px; font-size: 0.9em; opacity: 0.5; }
